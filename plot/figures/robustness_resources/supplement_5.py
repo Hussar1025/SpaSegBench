@@ -18,7 +18,7 @@ Top bars = completed-task count per method (stacked by platform, same colour); r
 count per dataset (platform colour); the number beside each bar = completed / applicable.
 Loading and name normalization follow robustness_bars.py (same as Fig. 2d); keep this script in the same
 directory as robustness_bars.py.
-Local run: python supp_fig_run_status.py
+Local run: python supplement_5.py
 """
 import os
 import re
@@ -32,7 +32,7 @@ from matplotlib.patches import Rectangle, Patch
 from matplotlib.lines import Line2D
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import supplement_4 as RB          # noqa: E402
+import robustness_bars as RB          # noqa: E402
 
 # ======================== Parameters ========================
 PATH_OMICS = RB.PATH_OMICS

@@ -5,7 +5,7 @@ Supplementary figure — dataset features vs segmentation accuracy (two figures,
      each cell shows ρ, P < 0.05 adds * (per-cell n is written to _spearman.csv); empty cells show a thin black dashed line
   b  One cell per method: F1 vs cell density (cells/mm²), colored by platform, with Spearman ρ over all datasets and within MERFISH
 Transcripts per cell is taken from the whole sample (scale info in Table S1); density = region reference cell count / area, datasets without area are excluded from the density analysis.
-Local run: python supp_fig_features.py (same directory as supp_common.py, robustness_bars.py)
+Local run: python supplement_8.py (same directory as supp_common.py, robustness_bars.py)
 """
 import numpy as np
 import pandas as pd
@@ -15,7 +15,7 @@ from matplotlib.colors import TwoSlopeNorm, LinearSegmentedColormap
 from matplotlib.lines import Line2D
 from scipy.stats import spearmanr
 
-import supplement_6 as C
+import supp_common as C
 
 OUT_NAME = "supp_fig_features"
 MIN_N = 5

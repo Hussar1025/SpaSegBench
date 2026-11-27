@@ -7,7 +7,7 @@ Supplementary figure C - downstream contamination (data: the Excel supplementary
 Full frame, both b panels enlarged; method names never overlap each other or the data points, and all stay inside the frame
       (near-coincident points merge into one label, e.g. "Cellpose-3, Cellpose-SAM, Mesmer"); c keeps only T and myeloid
 The Excel in FILES is auto-detected by content (the one with a "Table S5" sheet and a "Share of foreign transcripts" column), regardless of numbering.
-Local run: python supp_figC_contamination.py
+Local run: python supplement_3.py
 """
 import os
 

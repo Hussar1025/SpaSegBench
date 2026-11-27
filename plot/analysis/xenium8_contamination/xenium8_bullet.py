@@ -3,10 +3,10 @@
 """
 xenium_8 contamination source composition -- standalone bubble matrix script
 ==========================================
-Bubble plot extracted from contamination_xenium8.py so the style can be tuned repeatedly without rerunning the whole analysis.
+Bubble plot extracted from xenium8_contamination.py so the style can be tuned repeatedly without rerunning the whole analysis.
 
-Data: OUTDIR/bubble_source_data.csv (written automatically when contamination_xenium8.py runs)
-      If that file is missing, this script calls contamination_xenium8.compute() to compute and write it once.
+Data: OUTDIR/bubble_source_data.csv (written automatically when xenium8_contamination.py runs)
+      If that file is missing, this script calls xenium8_contamination.compute() to compute and write it once.
       --recompute forces a recompute.
 
 Each cell = fraction of foreign transcripts from a lineage, for one method and one case; columns are normalized into "cleanliness score"
@@ -16,8 +16,8 @@ Style (changes from the main script):
   · case colors: T = orange #ED7D31, myeloid = blue #5B9BD5 (v3 original), Epi/Tumor = #FFC000
   · bubble stroke 0.8 -> 1.6 (thicker)
   · smaller bubble gaps: GAP_EPS 0.018 -> 0.004 (only stroke width + 0.004 inch between adjacent largest bubbles)
-Run:  python bubble_xenium8.py            outputs OUTDIR/bubble_source.pdf / .png
-       python bubble_xenium8.py --recompute
+Run:  python xenium8_bullet.py            outputs OUTDIR/bubble_source.pdf / .png
+       python xenium8_bullet.py --recompute
 """
 import os
 import sys
@@ -91,8 +91,8 @@ def load_data():
     if os.path.exists(DATA_CSV) and "--recompute" not in sys.argv:
         print(f"Loaded {DATA_CSV}")
         return pd.read_csv(DATA_CSV)
-    print("no cached bubble data (or --recompute given), calling contamination_xenium8.compute() now")
-    import contamination_xenium8 as C
+    print("no cached bubble data (or --recompute given), calling xenium8_contamination.compute() now")
+    import xenium8_contamination as C
     methods, store = C.compute()
     C.save_bubble_data(methods, store)
     return pd.read_csv(DATA_CSV)

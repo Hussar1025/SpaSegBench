@@ -6,7 +6,7 @@ Supplementary figure A - robustness (data: the Excel robustness supplementary ta
   c  Within-platform range: MERFISH (13 datasets) and Xenium (10 datasets), one row per method, min-max line + median point
 Full frame for all subplots; content (method names, annotations) inside the frame; in a, method names never overlap each other or the points,
       gray region aligned exactly with the frame; c drops n; platform marker legend and category legend unified at the bottom.
-Local run: python supp_figA_robustness.py
+Local run: python supplement_1.py
 The Excel listed in FILES is auto-detected by content (the one with the "Platform vs tissue" sheet is the robustness table),
 regardless of its S6 or S7 numbering.
 """

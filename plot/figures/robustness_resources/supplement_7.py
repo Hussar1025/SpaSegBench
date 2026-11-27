@@ -5,7 +5,7 @@ Supplementary figure — computing resource vs data scale (two figures, one per 
      region cell count, transcript count (est.), and area for each method (R² shown in each cell)
   b  One cell per method: log-log scatter of runtime vs region transcript count (est.) with fit line, colored by platform
 Transcript count = region reference cell count × whole-sample transcripts per cell (scale info in Table S1); an estimate.
-Local run: python supp_fig_scaling.py (same directory as supp_common.py, robustness_bars.py)
+Local run: python supplement_7.py (same directory as supp_common.py, robustness_bars.py)
 """
 import numpy as np
 import pandas as pd
@@ -14,7 +14,7 @@ import matplotlib.pyplot as plt
 from matplotlib.colors import LinearSegmentedColormap, Normalize
 from matplotlib.lines import Line2D
 
-import supplement_6 as C
+import supp_common as C
 
 OUT_NAME = "supp_fig_scaling"
 MIN_N = 5                        # fits with fewer than 5 datasets are not reported

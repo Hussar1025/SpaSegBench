@@ -25,7 +25,7 @@ from matplotlib.lines import Line2D
 from matplotlib.patches import Patch
 from scipy.stats import spearmanr
 
-import supplement_6 as C
+import supp_common as C
 import supp_figB_rank_consistency as RC
 
 # ======================== Parameters ========================

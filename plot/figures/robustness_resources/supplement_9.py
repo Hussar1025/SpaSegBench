@@ -7,7 +7,7 @@ Each cell is the median F1 of that method on that category of datasets (per-cell
 cells with no dataset are left blank and get a thin black dashed diagonal (solid 2 pt, empty 1 pt);
 a column empty across the whole stratum is dropped; a row empty across all strata is dropped (all panels share one set of rows to stay aligned).
 Dataset species and image input are corrected per Table S1 (see supp_common.py).
-Local run: python supp_fig_stratified.py (same directory as supp_common.py, robustness_bars.py)
+Local run: python supplement_9.py (same directory as supp_common.py, robustness_bars.py)
 """
 import numpy as np
 import pandas as pd
@@ -16,7 +16,7 @@ import matplotlib.pyplot as plt
 from matplotlib.colors import LinearSegmentedColormap, Normalize
 from matplotlib.lines import Line2D
 
-import supplement_6 as C
+import supp_common as C
 
 OUT_NAME = "supp_fig_stratified"
 FONT = 6

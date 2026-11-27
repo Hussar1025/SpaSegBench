@@ -23,7 +23,7 @@ from matplotlib.patches import Rectangle
 from scipy.stats import spearmanr
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import supplement_4 as RB          # noqa: E402
+import robustness_bars as RB          # noqa: E402
 
 # ======================== Parameters ========================
 PATH_OMICS = RB.PATH_OMICS            # default same as Fig. 2d: yourpath/benchmark_result_omics.xlsx

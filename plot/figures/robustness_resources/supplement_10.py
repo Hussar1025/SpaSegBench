@@ -8,7 +8,7 @@ Supplementary figure — all heatmaps stacked vertically in one figure (columns 
 Empty cells get a thin black dashed diagonal (solid 2 pt, empty 1 pt); a column empty across all methods is dropped, a row empty across all heatmaps is dropped.
 All text is Arial Regular. After drawing, auto-check for pairwise text overlaps and cell text overflowing its cell; on problems enlarge cell width and spacing and redraw.
 Values come from the same three standalone scripts (their compute functions are called directly).
-Local run: python supp_fig_heatmaps_combined.py
+Local run: python supplement_10.py
 (same directory as supp_common.py, supp_fig_scaling.py, supp_fig_features.py, supp_fig_stratified.py, robustness_bars.py)
 """
 import numpy as np
@@ -18,7 +18,7 @@ import matplotlib.pyplot as plt
 from matplotlib.colors import LinearSegmentedColormap, Normalize, TwoSlopeNorm
 from matplotlib.lines import Line2D
 
-import supplement_6 as C
+import supp_common as C
 import supplement_7 as S
 import supplement_8 as F
 import supplement_9 as T

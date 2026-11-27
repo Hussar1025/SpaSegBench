@@ -49,7 +49,7 @@ Output (yourpath):
   relation_2.pdf
 
 Dependencies: pandas numpy scipy matplotlib openpyxl
-Run: python plot_consistency_final.py
+Run: python spearman_metrix.py
 """
 
 import os, re

@@ -17,7 +17,7 @@ import pandas as pd
 from matplotlib.patches import Rectangle
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import supplement_4 as RB          # noqa: E402
+import robustness_bars as RB          # noqa: E402
 
 # ======================== Paths ========================
 PATH_OMICS = RB.PATH_OMICS

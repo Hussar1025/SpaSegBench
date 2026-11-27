@@ -11,13 +11,13 @@ In-cell number = raw metric value (only the color is the normalized result)
 No borders, no legend. Missing cells are light gray and unannotated.
 
 Usage (no args needed; reads/writes the yourpath files, outputs next to the input):
-    python plot_seg_heatmap.py
-    python plot_seg_heatmap.py --norm minmax
-    python plot_seg_heatmap.py --row-order dataset
-    python plot_seg_heatmap.py --metrics Dice,IoU,PQ,AJI,F1,Boundary F1
-    python plot_seg_heatmap.py --add-counts          # also plot count columns (TP/FP/FN/over-seg...)
-    python plot_seg_heatmap.py --annot-normalized    # show normalized values in cells
-    python plot_seg_heatmap.py --colorbar            # add when a colorbar is needed
+    python heatmap_image_1.py
+    python heatmap_image_1.py --norm minmax
+    python heatmap_image_1.py --row-order dataset
+    python heatmap_image_1.py --metrics Dice,IoU,PQ,AJI,F1,Boundary F1
+    python heatmap_image_1.py --add-counts          # also plot count columns (TP/FP/FN/over-seg...)
+    python heatmap_image_1.py --annot-normalized    # show normalized values in cells
+    python heatmap_image_1.py --colorbar            # add when a colorbar is needed
 """
 
 from __future__ import annotations
